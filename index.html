@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Présences</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0"></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <nav>
+    <div class="logo">
+      <img src="sonatel.jpg" alt="Logo Sonatel">
+      <p class="promo">Promotion 2025</p>
+    </div>
+    <div class="link">
+      <a href="index.html"><i class="fa-solid fa-house"></i> Tableau de bord</a>
+      <a href="exo2.html"><i class="fa-solid fa-folder-open"></i> Promotions</a>
+      <a href="#"><i class="fa-solid fa-folder-closed"></i> Référentiels</a>
+      <a href="#"><i class="fa-solid fa-users"></i> Apprenants</a>
+      <a href="#"><i class="fa-solid fa-folder-minus"></i> Gestion des présences</a>
+      <a href="#"><i class="fa-solid fa-laptop"></i> Kits et Laptops</a>
+      <a href="#"><i class="fa-solid fa-chart-bar"></i> Rapports et Stats</a>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main>
+    <!-- Header -->
+    <div class="header">
+      <div class="search">
+        <form>
+          <input type="search" placeholder="Rechercher...">
+        </form>
+      </div>
+      <div class="barre">
+        <a href="#"><i class="fa-solid fa-bell"></i></a>
+        <div class="userName">Nom de l'utilisateur</div>
+        <img src="sonatel.jpg" alt="user">
+      </div>
+    </div>
+
+    <!-- Stat cards -->
+    <div class="stats-top">
+      <div class="stat orange">180<br><span>Apprenants</span></div>
+      <div class="stat">5<br><span>Référentiels</span></div>
+      <div class="stat">5<br><span>Stagiaires</span></div>
+      <div class="stat">13<br><span>Développeurs</span></div>
+    </div>
+
+    <!-- Middle section -->
+    <div class="middle">
+      <!-- Donut -->
+      <div class="card">
+        <h4>180 Apprenants</h4>
+        <canvas id="donutChart"></canvas>
+      </div>
+
+      <!-- Bar chart -->
+      <div class="card big">
+        <h4>Présences statistiques</h4>
+        <canvas id="barChart"></canvas>
+      </div>
+    </div>
+
+    <!-- Bottom section -->
+    <div class="bottom">
+      <div class="card">
+        <h4>Taux d'insertion Professionnelle</h4>
+        <canvas id="insertionChart"></canvas>
+      </div>
+      <div class="card">
+        <h4>Taux de Féminisation</h4>
+        <canvas id="femChart"></canvas>
+      </div>
+      <div class="card">
+        <h4>1000 Développeurs</h4>
+        <i class="fa-solid fa-code fa-3x icon"></i>
+      </div>
+      <div class="card">
+        <h4>4 Centres</h4>
+        <p>Dakar, Diamniadio, Ziguinchor, St-Louis</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
